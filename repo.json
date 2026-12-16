@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-pamphlet-connectlive/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-pamphlet-connectlive/",
-  "status": "planned"
+  "status": "ready"
 }
