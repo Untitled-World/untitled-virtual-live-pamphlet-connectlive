@@ -1,0 +1,113 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2593915769941778142
+  },
+  "m_Name": "PamphletBuildData",
+  "isCanClose": 0,
+  "isHalf": 1,
+  "defaultPage": 0,
+  "imageList": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7550808170598975412
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7406747590006723142
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4015010830257104161
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5745409764987237744
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1864789126869652870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7165795335437468481
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2695469901886379940
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 609503421214015039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2890662573505473629
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2133260134658782618
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5745694792082275137
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2018219687454515303
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4952504875868786722
+    }
+  ]
+}
