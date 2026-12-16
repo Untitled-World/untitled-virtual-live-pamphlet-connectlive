@@ -1,0 +1,113 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2593915769941778142
+  },
+  "m_Name": "PamphletBuildData",
+  "isCanClose": 0,
+  "isHalf": 1,
+  "defaultPage": 0,
+  "imageList": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5201391927781091919
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9081579060961654772
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5419182269794667247
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7144904179519174167
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1097442273111527959
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7732784675370922702
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4440130736061704506
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5024340890237672937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5971474755452237375
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7319361373809918620
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6589584495274902796
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1348119912359370594
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732693946574208549
+    }
+  ]
+}
